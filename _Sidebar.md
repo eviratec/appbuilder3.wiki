@@ -1,6 +1,6 @@
 ## API
 [API Reference](API-Reference)
 ## Design
-[Wireframes](Design:-Wireframes)
+[Wireframes](https://github.com/eviratec/appbuilder3/wiki/Design:-Wireframes)
 ## Resources
-[Docs & Utils](Resources:-Docs-&-utils)
+[Docs & Utils](https://github.com/eviratec/appbuilder3/wiki/Resources:-Docs-&-utils)
