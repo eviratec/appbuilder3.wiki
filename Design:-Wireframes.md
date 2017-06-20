@@ -4,5 +4,5 @@
 
 ### With example `schema` and `model`
 
-![appbuilder3 JSON-Schema Form Wireframe](https://s3-ap-southeast-2.amazonaws.com/eviratec.software/edit_product_model_detailed.png?t=138)
+![appbuilder3 JSON-Schema Form Wireframe](https://s3-ap-southeast-2.amazonaws.com/eviratec.software/edit_product_model_detailed.png?t=1387)
 
