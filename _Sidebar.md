@@ -1,5 +1,5 @@
 ## API
-[API Reference](API_Reference)
+[API Reference](API-Reference)
 ## Design
 [Wireframes](Design:-Wireframes)
 ## Resources
