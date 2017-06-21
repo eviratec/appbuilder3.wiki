@@ -2,24 +2,28 @@
 
 **[Try the demo on Codepen.io](https://codepen.io/eviratec-software/pen/NgpZbL)**
 
-## Include the JS
+## HTML
 
 ```html
-<script type="application/javascript"
-        src="bower_components/appbuilder3/appbuilder3.js"></script>
+<section ng-controller="FormContainerCtrl as $f">
+  <form id="UserSubmission"
+    ab-schema="$f.schema"
+    ab-form="$f.form"
+    ab-model="$f.model"
+    layout="column">
+  </form>
+</section>
 ```
 
-## Let Angular.js know your app depends on it
+## JavaScript
+
+### Option 1: Write your schema in-line
 
 ```javascript
 const MyApp = angular.module("MyApp", [
   "AppBuilder3"
 ]);
-```
 
-## Use an inline JSON Schema
-
-```javascript
 MyApp.controller("FormContainerCtrl", FormContainerCtrl);
 
 FormContainerCtrl.$inject = ["JsonSchema"];
@@ -68,11 +72,13 @@ function FormContainerCtrl (  JsonSchema) {
 }
 ```
 
-## Fetch a remote JSON Schema
-
-and it's $refs
+### Option 2: Use a remote schema
 
 ```javascript
+const MyApp = angular.module("MyApp", [
+  "AppBuilder3"
+]);
+
 MyApp.controller("FormContainerCtrl", FormContainerCtrl);
 
 FormContainerCtrl.$inject = ["JsonSchema"];
@@ -114,17 +120,4 @@ function FormContainerCtrl (  JsonSchema) {
   }
 
 }
-```
-
-## Render the form
-
-```html
-<section ng-controller="FormContainerCtrl as $f">
-  <form id="UserSubmission"
-    ab-schema="$f.schema"
-    ab-form="$f.form"
-    ab-model="$f.model"
-    layout="column">
-  </form>
-</section>
 ```
