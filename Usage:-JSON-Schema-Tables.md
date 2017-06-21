@@ -4,6 +4,10 @@ This functionality is currently in DEVELOPMENT
 It is available on the *DEV BRANCH ONLY*
 ```
 
+## Screenshot
+
+![appbuilder3 JSON-Schema Form Wireframe](https://s3-ap-southeast-2.amazonaws.com/eviratec.software/json-schema-table.png)
+
 ## Include the JS
 
 ```html
