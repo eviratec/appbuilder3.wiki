@@ -1,5 +1,6 @@
 ```
-NOTE: This functionality is currently dev only
+!! NOTE !!
+This functionality is currently in development and is available on the *DEV BRANCH ONLY*
 ```
 
 ## Include the JS
