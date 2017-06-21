@@ -4,7 +4,7 @@ This functionality is currently in DEVELOPMENT
 It is available on the *DEV BRANCH ONLY*
 ```
 
-![appbuilder3 JSON-Schema Form Wireframe](https://s3-ap-southeast-2.amazonaws.com/eviratec.software/json-schema-table.png)
+![appbuilder3 JSON-Schema Table: Product Price](https://s3-ap-southeast-2.amazonaws.com/eviratec.software/json-schema-table.png)
 
 ## HTML
 
