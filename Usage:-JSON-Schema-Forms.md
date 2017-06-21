@@ -17,7 +17,7 @@
 
 ## JavaScript
 
-### Option 1: Write your schema in-line
+### Option 1: In-line schema
 
 ```javascript
 const MyApp = angular.module("MyApp", [
@@ -72,7 +72,7 @@ function FormContainerCtrl (  JsonSchema) {
 }
 ```
 
-### Option 2: Use a remote schema
+### Option 2: Remote schema
 
 ```javascript
 const MyApp = angular.module("MyApp", [
