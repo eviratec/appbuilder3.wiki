@@ -1,6 +1,6 @@
-*Inspired by [schemaform](http://schemaform.io/)*
-
-**[Try the demo on Codepen.io](https://codepen.io/eviratec-software/pen/NgpZbL)**
+```
+NOTE: This functionality is currently dev only
+```
 
 ## Include the JS
 
